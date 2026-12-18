@@ -42,27 +42,11 @@
     ],
     [
       {
-        "id": "53445080-4660-4cb2-a8af-5a52f26ce334",
-        "type": "session-usage"
-      },
-      {
-        "id": "2e634413-0836-49a1-aecb-04f1155cf00c",
-        "type": "separator"
-      },
-      {
         "id": "322fd279-8b00-41ec-a133-1ab80f15d94a",
         "type": "weekly-usage"
       },
       {
         "id": "a22fe7ce-a4f3-48dc-940a-9835c767049f",
-        "type": "separator"
-      },
-      {
-        "id": "ff6b2577-d0c1-4714-b47f-99d139ea8127",
-        "type": "reset-timer"
-      },
-      {
-        "id": "ebbc881b-f574-47bf-9e9f-e9753562dbe7",
         "type": "separator"
       },
       {
